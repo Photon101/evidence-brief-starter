@@ -1,0 +1,211 @@
+{
+  "title": "Remote Computer-Only Work Surface Scan",
+  "objective": "Rank broad, computer-only earning lanes and select the next sellable deliverable instead of waiting for a perfect coding bounty.",
+  "buyer_context": "Useful for a founder, independent operator, or small team that wants a source-cited market or operations decision packet.",
+  "prepared_for": "Portfolio sample",
+  "prepared_by": "Photon101",
+  "prepared_at": "2026-05-17",
+  "questions": [
+    "Which lanes are broad enough to avoid overfitting to coding bounties?",
+    "Which lanes can be delivered asynchronously with clear evidence?",
+    "Which lanes support small fixed-price work without face-to-face sales?"
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Upwork software development freelance jobs",
+      "url": "https://www.upwork.com/freelance-jobs/software-development/",
+      "publisher": "Upwork",
+      "observed": "2026-05-17",
+      "reliability": "primary",
+      "notes": [
+        "Large project marketplace with fixed-price and hourly remote software tasks."
+      ],
+      "tags": ["freelance", "software", "marketplace"]
+    },
+    {
+      "id": "s2",
+      "title": "PeoplePerHour technology and programming projects",
+      "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming",
+      "publisher": "PeoplePerHour",
+      "observed": "2026-05-17",
+      "reliability": "primary",
+      "notes": [
+        "UK-friendly project board with visible technology and programming work."
+      ],
+      "tags": ["freelance", "uk", "programming"]
+    },
+    {
+      "id": "s3",
+      "title": "uTest tester network",
+      "url": "https://www.utest.com/",
+      "publisher": "uTest",
+      "observed": "2026-05-17",
+      "reliability": "primary",
+      "notes": [
+        "Computer-based crowdtesting and bug reporting can fit asynchronous QA packets."
+      ],
+      "tags": ["qa", "testing", "crowdtesting"]
+    },
+    {
+      "id": "s4",
+      "title": "DataAnnotation AI training work",
+      "url": "https://www.dataannotation.tech/",
+      "publisher": "DataAnnotation",
+      "observed": "2026-05-17",
+      "reliability": "primary",
+      "notes": [
+        "AI training and coding tasks can pay well after qualification but require platform onboarding."
+      ],
+      "tags": ["ai-training", "coding", "qualification"]
+    },
+    {
+      "id": "s5",
+      "title": "Photon101 proof-backed service catalog",
+      "url": "https://photon101.github.io/services.json",
+      "publisher": "Photon101",
+      "observed": "2026-05-17",
+      "reliability": "owned",
+      "notes": [
+        "Existing public catalog already exposes automation, QA, CI, scraping, and AI evaluation services."
+      ],
+      "tags": ["portfolio", "proof", "services"]
+    }
+  ],
+  "findings": [
+    {
+      "id": "f1",
+      "label": "Generic coding marketplaces are broad but crowded",
+      "claim": "Large freelance boards provide constant work surfaces, but competition and bid noise reduce expected value unless the offer is sharply packaged.",
+      "source_ids": ["s1", "s2"],
+      "impact": 4,
+      "confidence": 4,
+      "effort": 3,
+      "risk": 3,
+      "urgency": 4,
+      "tags": ["freelance"]
+    },
+    {
+      "id": "f2",
+      "label": "QA and bug-report packets broaden beyond development",
+      "claim": "Crowdtesting converts computer-only work into structured evidence, screenshots, repro steps, and severity calls.",
+      "source_ids": ["s3"],
+      "impact": 3,
+      "confidence": 4,
+      "effort": 2,
+      "risk": 2,
+      "urgency": 3,
+      "tags": ["qa"]
+    },
+    {
+      "id": "f3",
+      "label": "AI training platforms have high upside but gated onboarding",
+      "claim": "AI training and evaluator work can be lucrative, but qualification, legal terms, identity checks, and task availability make it less immediately controllable.",
+      "source_ids": ["s4"],
+      "impact": 5,
+      "confidence": 3,
+      "effort": 4,
+      "risk": 3,
+      "urgency": 3,
+      "tags": ["ai-training"]
+    },
+    {
+      "id": "f4",
+      "label": "Research briefs reuse existing strengths without waiting for a bounty",
+      "claim": "The existing Photon101 portfolio already has retrieval, scraping, Sheets, QA, and AI-evaluation assets that can support market scans, vendor shortlists, lead lists, and operations decision packets.",
+      "source_ids": ["s5"],
+      "impact": 5,
+      "confidence": 4,
+      "effort": 2,
+      "risk": 1,
+      "urgency": 5,
+      "tags": ["research", "operations"]
+    }
+  ],
+  "options": [
+    {
+      "id": "o1",
+      "label": "Productize source-cited evidence briefs",
+      "claim": "Offer fixed-scope market scans, vendor shortlists, QA evidence packets, lead-list audits, and operations decision briefs.",
+      "source_ids": ["s1", "s2", "s3", "s5"],
+      "impact": 5,
+      "confidence": 4,
+      "effort": 2,
+      "risk": 1,
+      "urgency": 5
+    },
+    {
+      "id": "o2",
+      "label": "Keep bidding only on narrow automation jobs",
+      "claim": "Continue with current automation-heavy marketplaces, but accept that most visible jobs are low signal and crowded.",
+      "source_ids": ["s1", "s2"],
+      "impact": 3,
+      "confidence": 3,
+      "effort": 4,
+      "risk": 3,
+      "urgency": 3
+    },
+    {
+      "id": "o3",
+      "label": "Prioritize AI-training onboarding",
+      "claim": "Pursue high-rate AI training lanes when approval gates are cleared, but do not treat them as immediate controllable work.",
+      "source_ids": ["s4"],
+      "impact": 5,
+      "confidence": 3,
+      "effort": 5,
+      "risk": 3,
+      "urgency": 3
+    }
+  ],
+  "actions": [
+    {
+      "id": "a1",
+      "label": "Publish proof repo",
+      "action": "Create a small deterministic evidence-brief generator and sample packet so buyers can inspect the deliverable format.",
+      "owner": "Photon101",
+      "priority": "high",
+      "due": "today",
+      "source_ids": ["s5"],
+      "impact": 5,
+      "confidence": 5,
+      "effort": 2,
+      "risk": 1,
+      "urgency": 5
+    },
+    {
+      "id": "a2",
+      "label": "Add broad offer to public catalog",
+      "action": "Expose the research, QA, and operations brief service alongside the current technical offers.",
+      "owner": "Photon101",
+      "priority": "high",
+      "due": "today",
+      "source_ids": ["s5"],
+      "impact": 5,
+      "confidence": 4,
+      "effort": 2,
+      "risk": 1,
+      "urgency": 5
+    }
+  ],
+  "risks": [
+    {
+      "id": "r1",
+      "risk": "Research work can become vague if scope is not fixed.",
+      "mitigation": "Sell a fixed artifact: source table, claims, ranked options, action plan, risks, gaps, and CSV export.",
+      "source_ids": ["s5"],
+      "severity": 3,
+      "likelihood": 3
+    },
+    {
+      "id": "r2",
+      "risk": "Some platforms prohibit automated or shared-agent work.",
+      "mitigation": "Use only channels where the work can be represented honestly and avoid human-only or AI-prohibited workflows.",
+      "source_ids": ["s1", "s2", "s4"],
+      "severity": 4,
+      "likelihood": 3
+    }
+  ],
+  "evidence_gaps": [
+    "This sample does not include private platform analytics or paid conversion data."
+  ]
+}

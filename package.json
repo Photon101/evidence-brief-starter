@@ -1,0 +1,25 @@
+{
+  "name": "evidence-brief-starter",
+  "version": "1.0.0",
+  "description": "Dependency-light source-cited evidence brief generator for market research, QA, ops triage, and vendor or lead-list decision packets.",
+  "type": "module",
+  "bin": {
+    "evidence-brief": "./src/cli.mjs"
+  },
+  "scripts": {
+    "demo": "node src/cli.mjs examples/remote-work-scan.json",
+    "demo:json": "node src/cli.mjs examples/remote-work-scan.json --format json",
+    "demo:csv": "node src/cli.mjs examples/remote-work-scan.json --format csv",
+    "test": "node --test"
+  },
+  "keywords": [
+    "research",
+    "brief",
+    "citations",
+    "market-research",
+    "operations",
+    "qa",
+    "lead-list"
+  ],
+  "license": "MIT"
+}
